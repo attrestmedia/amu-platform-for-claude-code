@@ -1,0 +1,6 @@
+# 로컬 에이전트 설정 파일
+/.agent-sync-root
+/.mcp.json
+/AGENTS.md
+/CLAUDE.md
+/opencode.json
